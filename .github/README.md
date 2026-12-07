@@ -51,7 +51,7 @@ Whether you run a community of 50 or 500,000 members, MeowRoBot keeps your chats
 Deploy your instance in under 2 minutes:
 
 <p align="center">
-  <a href="https://dashboard.heroku.com/new?template=https://github.com/TheAloneTeam/MeowRoBot">
+  <a href="https://dashboard.heroku.com/new?template=https://github.com/Yewsdhi/MeowRoBotroyal">
     <img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku" height="38"/>
   </a>
   &nbsp;&nbsp;
